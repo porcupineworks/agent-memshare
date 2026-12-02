@@ -3,6 +3,13 @@
 All notable changes are listed here. Versions follow [Semantic Versioning](https://semver.org); before
 1.0, a minor version may change behaviour or file formats, and says so.
 
+## 0.1.3 (2026-12-02)
+
+- Install script on macOS: installs without `--stores-root`. macOS's `/bin/bash` 3.2 stopped
+  before installing and still reported success.
+- Dependencies: System.CommandLine 3.0.0, newer test packages. Commands and their output are
+  unchanged.
+
 ## 0.1.2 (2026-11-27)
 
 - The repository moved to `porcupineworks/agent-memshare`. The install scripts download from it,
