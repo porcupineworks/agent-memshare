@@ -57,4 +57,4 @@ if command -v sha256sum >/dev/null; then actual="$(sha256sum "$tmp/$asset" | cut
 echo "checksum ok"
 
 tar -xzf "$tmp/$asset" -C "$tmp"
-"$tmp/memshare" install --machine "$MACHINE" "${EXTRA[@]}"
+"$tmp/memshare" install --machine "$MACHINE" ${EXTRA[@]+"${EXTRA[@]}"}
